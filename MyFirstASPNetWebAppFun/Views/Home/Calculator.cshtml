@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Training Cost Calculator";
+    // Change this number to whatever you want to charge per hour
+    var hourlyRate = 65;
+}
+
+<h1>Pickleball Tutoring Cost Calculator</h1>
+
+<div style="max-width: 420px;">
+
+    <div style="margin-bottom: 12px;">
+        <label for="hours">Hours needed:</label><br />
+        <input id="hours" type="number" min="0" step="0.5" style="width: 100%;" />
+        <div id="hoursError" style="color: red; display: none; margin-top: 6px;">
+            Please enter a positive number of hours.
+        </div>
+    </div>
+
+    <div style="margin-bottom: 12px;">
+        <label for="rate">Rate per hour:</label><br />
+        <input id="rate" type="text" value="@hourlyRate" readonly style="width: 100%;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+        <button id="btnCalculate" type="button">Calculate Total</button>
+    </div>
+
+    <div style="margin-bottom: 12px;">
+        <label for="total">Total:</label><br />
+        <input id="total" type="text" readonly style="width: 100%;" />
+    </div>
+
+    <a asp-controller="Home" asp-action="Index">Back to Home</a>
+</div>
+
+@section Scripts {
+    <!-- jQuery (CDN) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Your calculator script -->
+    <script src="~/js/calculator.js"></script>
+
+    <!-- Pass the rate to JS safely -->
+    <script>
+        window.hourlyRate = @hourlyRate;
+    </script>
+}

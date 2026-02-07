@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "Pickleball Training";
+}
+
+<div class="container" style="margin-top: 40px;">
+
+    <!-- Heading -->
+    <div class="text-center" style="margin-bottom: 50px;">
+        <h1 class="display-4">Pickleball Training Hub</h1>
+        <p>Helping players improve their skills, confidence, and love for the game.</p>
+    </div>
+
+    <!-- Section 1: Image left, text right -->
+    <div class="row align-items-center" style="margin-bottom: 60px;">
+        <div class="col-md-6">
+            <img src="/images/court.jpg"
+                 alt="Pickleball court"
+                 style="width: 100%; border-radius: 10px;" />
+        </div>
+        <div class="col-md-6">
+            <p>
+                Pickleball is a fast-growing sport that combines elements of tennis,
+                badminton, and ping-pong. I enjoy helping players of all experience
+                levels learn the fundamentals of the game, improve their footwork,
+                and build confidence on the court. Whether you are brand new or
+                looking to sharpen specific skills, structured training can make a
+                huge difference.
+            </p>
+        </div>
+    </div>
+
+    <!-- Section 2: Image right, text left -->
+    <div class="row align-items-center" style="margin-bottom: 60px;">
+        <div class="col-md-6 order-md-2">
+            <img src="/images/ScenicPickle.jpg"
+                 alt="Scenic pickleball location"
+                 style="width: 100%; border-radius: 10px;" />
+        </div>
+        <div class="col-md-6 order-md-1">
+            <p>
+                One of the best parts of pickleball is how social and accessible it
+                is. Games can be played indoors or outdoors, casually with friends
+                or competitively in tournaments. I enjoy sharing strategies,
+                positioning tips, and match-play advice that help players feel more
+                comfortable and excited to keep improving.
+            </p>
+        </div>
+    </div>
+
+    <!-- Link to Calculator -->
+    <div class="text-center" style="margin-bottom: 40px;">
+        <p>
+            Interested in training rates?
+            <a asp-controller="Home" asp-action="Calculator">
+                Click here to calculate your total cost.
+            </a>
+        </p>
+    </div>
+
+</div>
